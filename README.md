@@ -59,7 +59,7 @@ LLM Question Answering
 - Neo4j
 - OpenAI API
 - LangChain
-- FAISS
+- ChromaDB
 - Docker
 - FastAPI
 - NetworkX
