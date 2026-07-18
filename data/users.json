@@ -1,0 +1,27 @@
+[
+    {
+        "id": "U01",
+        "name": "Alice Smith",
+        "role": "Backend Engineer"
+    },
+    {
+        "id": "U02",
+        "name": "Bob Jones",
+        "role": "DevOps Engineer"
+    },
+    {
+        "id": "U03",
+        "name": "Charlie Brown",
+        "role": "Frontend Engineer"
+    },
+    {
+        "id": "U04",
+        "name": "Diana Prince",
+        "role": "Product Manager"
+    },
+    {
+        "id": "U05",
+        "name": "Eve Adams",
+        "role": "Data Scientist"
+    }
+]

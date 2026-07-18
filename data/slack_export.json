@@ -1,0 +1,858 @@
+[
+    {
+        "client_msg_id": "f881713f-5d71-4d6e-b67f-ec5a15ee1d39",
+        "type": "message",
+        "text": "I just trained the new model for Project Zeus. It's pushed to the MLflow registry.",
+        "user": "U05",
+        "ts": "1779231236.473162",
+        "thread_ts": "1779231236.473162"
+    },
+    {
+        "client_msg_id": "ceef18aa-b3a3-46e7-82de-9218c3b20569",
+        "type": "message",
+        "text": "Awesome. We can integrate that into recommendation-engine now.",
+        "user": "U01",
+        "ts": "1779231416.473162",
+        "thread_ts": "1779231236.473162"
+    },
+    {
+        "client_msg_id": "bebd74ab-5316-4329-a66f-e7a4fba007e6",
+        "type": "message",
+        "text": "Make sure data-pipelines has the updated dependencies before we deploy.",
+        "user": "U02",
+        "ts": "1779232436.473162",
+        "thread_ts": "1779231236.473162"
+    },
+    {
+        "client_msg_id": "23f0b50d-1378-423b-a8d7-f67d333d315d",
+        "type": "message",
+        "text": "Team, for Data Lake Migration, are we going with MongoDB or PostgreSQL for the new user-dashboard?",
+        "user": "U04",
+        "ts": "1779418436.473162",
+        "thread_ts": "1779418436.473162"
+    },
+    {
+        "client_msg_id": "9ccc3183-5c60-41af-8447-496988a5bd7e",
+        "type": "message",
+        "text": "I strongly suggest PostgreSQL. We need ACID compliance for billing.",
+        "user": "U01",
+        "ts": "1779419096.473162",
+        "thread_ts": "1779418436.473162"
+    },
+    {
+        "client_msg_id": "4ee6a4d1-614b-4659-8752-5665bfcbd9b5",
+        "type": "message",
+        "text": "Agreed. I'll setup the AWS RDS instance today for user-dashboard.",
+        "user": "U02",
+        "ts": "1779418916.473162",
+        "thread_ts": "1779418436.473162"
+    },
+    {
+        "client_msg_id": "2e32a95d-a296-4890-bb37-792eac3b31b9",
+        "type": "message",
+        "text": "Perfect, capturing this architecture decision in ENG-1023.",
+        "user": "U04",
+        "ts": "1779420776.473162",
+        "thread_ts": "1779418436.473162"
+    },
+    {
+        "client_msg_id": "fd39f4fe-632a-4333-8bf8-055caee2f4b2",
+        "type": "message",
+        "text": "I just trained the new model for Project Apollo. It's pushed to the MLflow registry.",
+        "user": "U05",
+        "ts": "1779594836.473162",
+        "thread_ts": "1779594836.473162"
+    },
+    {
+        "client_msg_id": "8acadeb6-52af-4403-a1e6-58a3331dd080",
+        "type": "message",
+        "text": "Awesome. We can integrate that into auth-service now.",
+        "user": "U01",
+        "ts": "1779595736.473162",
+        "thread_ts": "1779594836.473162"
+    },
+    {
+        "client_msg_id": "615b18d4-b9ba-4c24-a37d-f2e1935cabd5",
+        "type": "message",
+        "text": "Make sure frontend-app has the updated dependencies before we deploy.",
+        "user": "U02",
+        "ts": "1779595076.473162",
+        "thread_ts": "1779594836.473162"
+    },
+    {
+        "client_msg_id": "bd983664-481a-49ad-ab18-afc25ed2dffd",
+        "type": "message",
+        "text": "Hey <@U01>, users are reporting that the recommendation-engine is timing out.",
+        "user": "U03",
+        "ts": "1779756836.473162",
+        "thread_ts": "1779756836.473162"
+    },
+    {
+        "client_msg_id": "8fdd23a1-8256-49a8-9860-f0304169666d",
+        "type": "message",
+        "text": "Let me check the logs in Datadog... Ah, the database index is missing. I'll create a hotfix PR in backend-monorepo.",
+        "user": "U01",
+        "ts": "1779757616.473162",
+        "thread_ts": "1779756836.473162"
+    },
+    {
+        "client_msg_id": "3d556427-2652-4a79-9edc-afc5800b5204",
+        "type": "message",
+        "text": "Once you merge, let me know and I'll trigger the Jenkins pipeline for Data Lake Migration.",
+        "user": "U02",
+        "ts": "1779758396.473162",
+        "thread_ts": "1779756836.473162"
+    },
+    {
+        "client_msg_id": "ea6215d7-fd5e-4645-9159-e637a6c70e3a",
+        "type": "message",
+        "text": "Team, for Project Apollo, are we going with MongoDB or PostgreSQL for the new auth-service?",
+        "user": "U04",
+        "ts": "1779911636.473162",
+        "thread_ts": "1779911636.473162"
+    },
+    {
+        "client_msg_id": "247166cc-fa7a-4a92-82c7-b506c6a02871",
+        "type": "message",
+        "text": "I strongly suggest PostgreSQL. We need ACID compliance for billing.",
+        "user": "U01",
+        "ts": "1779912116.473162",
+        "thread_ts": "1779911636.473162"
+    },
+    {
+        "client_msg_id": "655d89ff-90f8-4d71-b100-edf38d21413b",
+        "type": "message",
+        "text": "Agreed. I'll setup the AWS RDS instance today for auth-service.",
+        "user": "U02",
+        "ts": "1779911876.473162",
+        "thread_ts": "1779911636.473162"
+    },
+    {
+        "client_msg_id": "6000f456-cc21-4dad-a580-04c5f2d9f398",
+        "type": "message",
+        "text": "Perfect, capturing this architecture decision in DATA-201.",
+        "user": "U04",
+        "ts": "1779913616.473162",
+        "thread_ts": "1779911636.473162"
+    },
+    {
+        "client_msg_id": "d0e97c04-7cda-4b38-be10-8587863870fb",
+        "type": "message",
+        "text": "Hey <@U01>, users are reporting that the user-dashboard is timing out.",
+        "user": "U03",
+        "ts": "1780098836.473162",
+        "thread_ts": "1780098836.473162"
+    },
+    {
+        "client_msg_id": "2bc0e897-16f2-4fe6-8a30-19fa2a10d0b3",
+        "type": "message",
+        "text": "Let me check the logs in Datadog... Ah, the database index is missing. I'll create a hotfix PR in data-pipelines.",
+        "user": "U01",
+        "ts": "1780099436.473162",
+        "thread_ts": "1780098836.473162"
+    },
+    {
+        "client_msg_id": "55c3be6b-7ac5-4124-a033-e6f285999dfd",
+        "type": "message",
+        "text": "Once you merge, let me know and I'll trigger the Jenkins pipeline for Data Lake Migration.",
+        "user": "U02",
+        "ts": "1780099196.473162",
+        "thread_ts": "1780098836.473162"
+    },
+    {
+        "client_msg_id": "7a982c8f-f641-4cef-a6fd-b209878b9e9e",
+        "type": "message",
+        "text": "I am deploying the new auth-service version to production now. Related to ticket ENG-1023.",
+        "user": "U02",
+        "ts": "1780289636.473162",
+        "thread_ts": "1780289636.473162"
+    },
+    {
+        "client_msg_id": "8f6bb5da-6599-401c-b16a-26fbf0ecdbfa",
+        "type": "message",
+        "text": "Wait, did PR #405 get merged into backend-monorepo for Project Apollo?",
+        "user": "U01",
+        "ts": "1780290296.473162",
+        "thread_ts": "1780289636.473162"
+    },
+    {
+        "client_msg_id": "93c85140-e55d-46aa-a5d2-cf42e3924832",
+        "type": "message",
+        "text": "Yes, <@U01> approved it this morning.",
+        "user": "U02",
+        "ts": "1780290596.473162",
+        "thread_ts": "1780289636.473162"
+    },
+    {
+        "client_msg_id": "22780fe3-34a8-4554-963a-f3ee0d8e7f79",
+        "type": "message",
+        "text": "Uh oh, I'm seeing 500 errors on the frontend dashboard right after this deploy. Opening INC-402.",
+        "user": "U03",
+        "ts": "1780290356.473162",
+        "thread_ts": "1780289636.473162"
+    },
+    {
+        "client_msg_id": "a8c9f52d-146f-4fd2-a942-284499d92d38",
+        "type": "message",
+        "text": "Rolling back auth-service. Looks like it depends on the old database schema.",
+        "user": "U02",
+        "ts": "1780292276.473162",
+        "thread_ts": "1780289636.473162"
+    },
+    {
+        "client_msg_id": "843a3657-08ca-45b6-8a45-ea5c55f47f63",
+        "type": "message",
+        "text": "I just trained the new model for Project Apollo. It's pushed to the MLflow registry.",
+        "user": "U05",
+        "ts": "1780444436.473162",
+        "thread_ts": "1780444436.473162"
+    },
+    {
+        "client_msg_id": "62003bd1-1b4e-45ea-b381-85bd6214c1ca",
+        "type": "message",
+        "text": "Awesome. We can integrate that into user-dashboard now.",
+        "user": "U01",
+        "ts": "1780445276.473162",
+        "thread_ts": "1780444436.473162"
+    },
+    {
+        "client_msg_id": "6c365dea-5045-4a82-9179-bb87c0d85e9e",
+        "type": "message",
+        "text": "Make sure data-pipelines has the updated dependencies before we deploy.",
+        "user": "U02",
+        "ts": "1780445276.473162",
+        "thread_ts": "1780444436.473162"
+    },
+    {
+        "client_msg_id": "c60b9c6f-3636-488b-9bbb-a11166365c1c",
+        "type": "message",
+        "text": "I just trained the new model for Project Zeus. It's pushed to the MLflow registry.",
+        "user": "U05",
+        "ts": "1780606436.473162",
+        "thread_ts": "1780606436.473162"
+    },
+    {
+        "client_msg_id": "2e71050f-b23d-4dc7-9990-d8484ef8e489",
+        "type": "message",
+        "text": "Awesome. We can integrate that into recommendation-engine now.",
+        "user": "U01",
+        "ts": "1780607276.473162",
+        "thread_ts": "1780606436.473162"
+    },
+    {
+        "client_msg_id": "f96e61db-07c2-4797-a808-250796a15112",
+        "type": "message",
+        "text": "Make sure backend-monorepo has the updated dependencies before we deploy.",
+        "user": "U02",
+        "ts": "1780607036.473162",
+        "thread_ts": "1780606436.473162"
+    },
+    {
+        "client_msg_id": "d2e47b9b-9f7a-45d4-92e5-4cf8b3787ee2",
+        "type": "message",
+        "text": "Team, for Data Lake Migration, are we going with MongoDB or PostgreSQL for the new payment-gateway?",
+        "user": "U04",
+        "ts": "1780779236.473162",
+        "thread_ts": "1780779236.473162"
+    },
+    {
+        "client_msg_id": "d5d1def7-6d03-4bd2-bf22-3ce02fc72713",
+        "type": "message",
+        "text": "I strongly suggest PostgreSQL. We need ACID compliance for billing.",
+        "user": "U01",
+        "ts": "1780779716.473162",
+        "thread_ts": "1780779236.473162"
+    },
+    {
+        "client_msg_id": "a75caaec-f1ac-413e-bf23-f36ecc54fdae",
+        "type": "message",
+        "text": "Agreed. I'll setup the AWS RDS instance today for payment-gateway.",
+        "user": "U02",
+        "ts": "1780780796.473162",
+        "thread_ts": "1780779236.473162"
+    },
+    {
+        "client_msg_id": "f14e2f31-6739-458e-bce0-5c1ea181c0b0",
+        "type": "message",
+        "text": "Perfect, capturing this architecture decision in ENG-1044.",
+        "user": "U04",
+        "ts": "1780781216.473162",
+        "thread_ts": "1780779236.473162"
+    },
+    {
+        "client_msg_id": "64cdf0bf-4f91-4d74-9858-dd72d28ca248",
+        "type": "message",
+        "text": "I just trained the new model for Project Zeus. It's pushed to the MLflow registry.",
+        "user": "U05",
+        "ts": "1780952036.473162",
+        "thread_ts": "1780952036.473162"
+    },
+    {
+        "client_msg_id": "8ad1c78a-c2b8-428d-92ef-fb3e50744d9b",
+        "type": "message",
+        "text": "Awesome. We can integrate that into recommendation-engine now.",
+        "user": "U01",
+        "ts": "1780952576.473162",
+        "thread_ts": "1780952036.473162"
+    },
+    {
+        "client_msg_id": "221e75a2-13a7-4282-9f9d-2d8f217dcd3a",
+        "type": "message",
+        "text": "Make sure frontend-app has the updated dependencies before we deploy.",
+        "user": "U02",
+        "ts": "1780952516.473162",
+        "thread_ts": "1780952036.473162"
+    },
+    {
+        "client_msg_id": "5f4b8949-69a3-42b2-8cf1-755c6154bbc9",
+        "type": "message",
+        "text": "Team, for Project Apollo, are we going with MongoDB or PostgreSQL for the new recommendation-engine?",
+        "user": "U04",
+        "ts": "1781146436.473162",
+        "thread_ts": "1781146436.473162"
+    },
+    {
+        "client_msg_id": "f55ae744-273f-43d8-bcac-2d80772c2380",
+        "type": "message",
+        "text": "I strongly suggest PostgreSQL. We need ACID compliance for billing.",
+        "user": "U01",
+        "ts": "1781146676.473162",
+        "thread_ts": "1781146436.473162"
+    },
+    {
+        "client_msg_id": "c73904b8-bbd3-4cfe-8944-0bfafcfd7f60",
+        "type": "message",
+        "text": "Agreed. I'll setup the AWS RDS instance today for recommendation-engine.",
+        "user": "U02",
+        "ts": "1781147156.473162",
+        "thread_ts": "1781146436.473162"
+    },
+    {
+        "client_msg_id": "9a10fa6f-a5b2-4b82-ac26-68034bd12b75",
+        "type": "message",
+        "text": "Perfect, capturing this architecture decision in DATA-201.",
+        "user": "U04",
+        "ts": "1781149136.473162",
+        "thread_ts": "1781146436.473162"
+    },
+    {
+        "client_msg_id": "62e6c9a8-8c6d-475a-ab4c-f61d26188ec4",
+        "type": "message",
+        "text": "Team, for Project Zeus, are we going with MongoDB or PostgreSQL for the new payment-gateway?",
+        "user": "U04",
+        "ts": "1781290436.473162",
+        "thread_ts": "1781290436.473162"
+    },
+    {
+        "client_msg_id": "3f6ac549-3786-4106-8525-ed637a8183e5",
+        "type": "message",
+        "text": "I strongly suggest PostgreSQL. We need ACID compliance for billing.",
+        "user": "U01",
+        "ts": "1781290856.473162",
+        "thread_ts": "1781290436.473162"
+    },
+    {
+        "client_msg_id": "ba9c29b5-3f5d-4775-9e3c-4841c7ac9df4",
+        "type": "message",
+        "text": "Agreed. I'll setup the AWS RDS instance today for payment-gateway.",
+        "user": "U02",
+        "ts": "1781291756.473162",
+        "thread_ts": "1781290436.473162"
+    },
+    {
+        "client_msg_id": "cba5d6a4-4cd4-4d84-8539-9f7bf819c131",
+        "type": "message",
+        "text": "Perfect, capturing this architecture decision in ENG-1023.",
+        "user": "U04",
+        "ts": "1781293136.473162",
+        "thread_ts": "1781290436.473162"
+    },
+    {
+        "client_msg_id": "2b7178ea-ff4c-40b3-a37d-c75fe0ecb565",
+        "type": "message",
+        "text": "Hey <@U01>, users are reporting that the user-dashboard is timing out.",
+        "user": "U03",
+        "ts": "1781484836.473162",
+        "thread_ts": "1781484836.473162"
+    },
+    {
+        "client_msg_id": "e8b89227-ab96-4343-8359-af63e640ce4c",
+        "type": "message",
+        "text": "Let me check the logs in Datadog... Ah, the database index is missing. I'll create a hotfix PR in backend-monorepo.",
+        "user": "U01",
+        "ts": "1781485496.473162",
+        "thread_ts": "1781484836.473162"
+    },
+    {
+        "client_msg_id": "3b86b128-4ce7-458b-b5b3-c073181dba69",
+        "type": "message",
+        "text": "Once you merge, let me know and I'll trigger the Jenkins pipeline for Data Lake Migration.",
+        "user": "U02",
+        "ts": "1781486156.473162",
+        "thread_ts": "1781484836.473162"
+    },
+    {
+        "client_msg_id": "e8dc563f-bd8e-4c6a-b3d0-dcd8a0ea7dac",
+        "type": "message",
+        "text": "I just trained the new model for Project Apollo. It's pushed to the MLflow registry.",
+        "user": "U05",
+        "ts": "1781632436.473162",
+        "thread_ts": "1781632436.473162"
+    },
+    {
+        "client_msg_id": "0d406b3d-ad3a-4ccf-a49f-b2d0aff2f59e",
+        "type": "message",
+        "text": "Awesome. We can integrate that into user-dashboard now.",
+        "user": "U01",
+        "ts": "1781633336.473162",
+        "thread_ts": "1781632436.473162"
+    },
+    {
+        "client_msg_id": "8346275d-c232-4ef3-8a54-c261ff3d00fa",
+        "type": "message",
+        "text": "Make sure data-pipelines has the updated dependencies before we deploy.",
+        "user": "U02",
+        "ts": "1781632916.473162",
+        "thread_ts": "1781632436.473162"
+    },
+    {
+        "client_msg_id": "fcb14d9e-53d3-4463-afe4-a6e0e8b8915b",
+        "type": "message",
+        "text": "Team, for Project Apollo, are we going with MongoDB or PostgreSQL for the new recommendation-engine?",
+        "user": "U04",
+        "ts": "1781844836.473162",
+        "thread_ts": "1781844836.473162"
+    },
+    {
+        "client_msg_id": "daf0642b-d73d-40ce-8db6-8a97808aaf73",
+        "type": "message",
+        "text": "I strongly suggest PostgreSQL. We need ACID compliance for billing.",
+        "user": "U01",
+        "ts": "1781844956.473162",
+        "thread_ts": "1781844836.473162"
+    },
+    {
+        "client_msg_id": "5cf9f4ff-d8dd-47f7-a72d-dfa8863a24dd",
+        "type": "message",
+        "text": "Agreed. I'll setup the AWS RDS instance today for recommendation-engine.",
+        "user": "U02",
+        "ts": "1781845676.473162",
+        "thread_ts": "1781844836.473162"
+    },
+    {
+        "client_msg_id": "bdcbe469-60c2-4423-a61f-2586a0c23ea3",
+        "type": "message",
+        "text": "Perfect, capturing this architecture decision in ENG-1023.",
+        "user": "U04",
+        "ts": "1781846276.473162",
+        "thread_ts": "1781844836.473162"
+    },
+    {
+        "client_msg_id": "568e56ca-83cf-4b35-ad84-172cd143b106",
+        "type": "message",
+        "text": "Hey <@U01>, users are reporting that the payment-gateway is timing out.",
+        "user": "U03",
+        "ts": "1781992436.473162",
+        "thread_ts": "1781992436.473162"
+    },
+    {
+        "client_msg_id": "47061b33-cd87-4c30-9ec0-9263c413afad",
+        "type": "message",
+        "text": "Let me check the logs in Datadog... Ah, the database index is missing. I'll create a hotfix PR in backend-monorepo.",
+        "user": "U01",
+        "ts": "1781993216.473162",
+        "thread_ts": "1781992436.473162"
+    },
+    {
+        "client_msg_id": "38087e24-497f-4c96-bac7-d03ab551aaa1",
+        "type": "message",
+        "text": "Once you merge, let me know and I'll trigger the Jenkins pipeline for Project Apollo.",
+        "user": "U02",
+        "ts": "1781994236.473162",
+        "thread_ts": "1781992436.473162"
+    },
+    {
+        "client_msg_id": "983afba7-142f-4afb-89bb-eb9ce141565e",
+        "type": "message",
+        "text": "Hey <@U01>, users are reporting that the recommendation-engine is timing out.",
+        "user": "U03",
+        "ts": "1782186836.473162",
+        "thread_ts": "1782186836.473162"
+    },
+    {
+        "client_msg_id": "3b651971-b0b2-43e8-a00d-8dc0fd501374",
+        "type": "message",
+        "text": "Let me check the logs in Datadog... Ah, the database index is missing. I'll create a hotfix PR in data-pipelines.",
+        "user": "U01",
+        "ts": "1782187256.473162",
+        "thread_ts": "1782186836.473162"
+    },
+    {
+        "client_msg_id": "bd07619e-6cb4-435f-a343-301ec0a2b269",
+        "type": "message",
+        "text": "Once you merge, let me know and I'll trigger the Jenkins pipeline for Project Zeus.",
+        "user": "U02",
+        "ts": "1782188516.473162",
+        "thread_ts": "1782186836.473162"
+    },
+    {
+        "client_msg_id": "a2bfdb43-bf4e-419a-99db-673367164bbf",
+        "type": "message",
+        "text": "I am deploying the new auth-service version to production now. Related to ticket DATA-201.",
+        "user": "U02",
+        "ts": "1782363236.473162",
+        "thread_ts": "1782363236.473162"
+    },
+    {
+        "client_msg_id": "a5c0969a-7b05-40bc-a3cd-ddcb6f4385b7",
+        "type": "message",
+        "text": "Wait, did PR #405 get merged into backend-monorepo for Project Zeus?",
+        "user": "U01",
+        "ts": "1782363716.473162",
+        "thread_ts": "1782363236.473162"
+    },
+    {
+        "client_msg_id": "4d9442c2-bc96-4cd9-83e7-acea48376608",
+        "type": "message",
+        "text": "Yes, <@U01> approved it this morning.",
+        "user": "U02",
+        "ts": "1782364196.473162",
+        "thread_ts": "1782363236.473162"
+    },
+    {
+        "client_msg_id": "53f19648-8479-415c-8217-b2e9eafdfc7e",
+        "type": "message",
+        "text": "Uh oh, I'm seeing 500 errors on the frontend dashboard right after this deploy. Opening INC-699.",
+        "user": "U03",
+        "ts": "1782365036.473162",
+        "thread_ts": "1782363236.473162"
+    },
+    {
+        "client_msg_id": "48e7194d-b5b8-448b-8947-ed062dffedcf",
+        "type": "message",
+        "text": "Rolling back auth-service. Looks like it depends on the old database schema.",
+        "user": "U02",
+        "ts": "1782365156.473162",
+        "thread_ts": "1782363236.473162"
+    },
+    {
+        "client_msg_id": "25fd53ba-2722-42e2-8056-8fc542de45c0",
+        "type": "message",
+        "text": "Team, for Data Lake Migration, are we going with MongoDB or PostgreSQL for the new user-dashboard?",
+        "user": "U04",
+        "ts": "1782507236.473162",
+        "thread_ts": "1782507236.473162"
+    },
+    {
+        "client_msg_id": "fc1557b7-d449-46b4-aad1-ce612b586093",
+        "type": "message",
+        "text": "I strongly suggest PostgreSQL. We need ACID compliance for billing.",
+        "user": "U01",
+        "ts": "1782507956.473162",
+        "thread_ts": "1782507236.473162"
+    },
+    {
+        "client_msg_id": "14080fb8-c7c6-43ba-b08b-9ab52691fde2",
+        "type": "message",
+        "text": "Agreed. I'll setup the AWS RDS instance today for user-dashboard.",
+        "user": "U02",
+        "ts": "1782507716.473162",
+        "thread_ts": "1782507236.473162"
+    },
+    {
+        "client_msg_id": "b1e60b85-be87-4124-85d4-89a43d518139",
+        "type": "message",
+        "text": "Perfect, capturing this architecture decision in DATA-201.",
+        "user": "U04",
+        "ts": "1782509936.473162",
+        "thread_ts": "1782507236.473162"
+    },
+    {
+        "client_msg_id": "4a67d576-f327-4b95-bab4-4fd0f30cb31b",
+        "type": "message",
+        "text": "Team, for Project Zeus, are we going with MongoDB or PostgreSQL for the new user-dashboard?",
+        "user": "U04",
+        "ts": "1782698036.473162",
+        "thread_ts": "1782698036.473162"
+    },
+    {
+        "client_msg_id": "783f5355-a0f0-49bf-a93b-b510ce27d624",
+        "type": "message",
+        "text": "I strongly suggest PostgreSQL. We need ACID compliance for billing.",
+        "user": "U01",
+        "ts": "1782698516.473162",
+        "thread_ts": "1782698036.473162"
+    },
+    {
+        "client_msg_id": "6f49c8a9-84c7-4229-afc2-bfab49137f95",
+        "type": "message",
+        "text": "Agreed. I'll setup the AWS RDS instance today for user-dashboard.",
+        "user": "U02",
+        "ts": "1782698636.473162",
+        "thread_ts": "1782698036.473162"
+    },
+    {
+        "client_msg_id": "c3659f22-6b7d-42f3-8119-d2da5c8f26f7",
+        "type": "message",
+        "text": "Perfect, capturing this architecture decision in DATA-201.",
+        "user": "U04",
+        "ts": "1782700196.473162",
+        "thread_ts": "1782698036.473162"
+    },
+    {
+        "client_msg_id": "1828a824-eb28-42b0-843c-cbfd0767a886",
+        "type": "message",
+        "text": "I just trained the new model for Project Apollo. It's pushed to the MLflow registry.",
+        "user": "U05",
+        "ts": "1782852836.473162",
+        "thread_ts": "1782852836.473162"
+    },
+    {
+        "client_msg_id": "84efdcff-a768-476c-8766-fcb97975c23e",
+        "type": "message",
+        "text": "Awesome. We can integrate that into user-dashboard now.",
+        "user": "U01",
+        "ts": "1782853736.473162",
+        "thread_ts": "1782852836.473162"
+    },
+    {
+        "client_msg_id": "84b54797-d3bc-4679-91d6-f4be3e608886",
+        "type": "message",
+        "text": "Make sure frontend-app has the updated dependencies before we deploy.",
+        "user": "U02",
+        "ts": "1782853076.473162",
+        "thread_ts": "1782852836.473162"
+    },
+    {
+        "client_msg_id": "4cc90a55-d193-4b5f-a63c-75af0d6e088e",
+        "type": "message",
+        "text": "I just trained the new model for Data Lake Migration. It's pushed to the MLflow registry.",
+        "user": "U05",
+        "ts": "1783018436.473162",
+        "thread_ts": "1783018436.473162"
+    },
+    {
+        "client_msg_id": "eaf685fc-b04d-422a-9167-fa0b40578aa6",
+        "type": "message",
+        "text": "Awesome. We can integrate that into auth-service now.",
+        "user": "U01",
+        "ts": "1783019336.473162",
+        "thread_ts": "1783018436.473162"
+    },
+    {
+        "client_msg_id": "2785d8b5-76dd-48d6-8588-523703c0c13a",
+        "type": "message",
+        "text": "Make sure backend-monorepo has the updated dependencies before we deploy.",
+        "user": "U02",
+        "ts": "1783019036.473162",
+        "thread_ts": "1783018436.473162"
+    },
+    {
+        "client_msg_id": "b719aa3a-cfe5-43b3-aaad-0115617b004f",
+        "type": "message",
+        "text": "Team, for Data Lake Migration, are we going with MongoDB or PostgreSQL for the new payment-gateway?",
+        "user": "U04",
+        "ts": "1783198436.473162",
+        "thread_ts": "1783198436.473162"
+    },
+    {
+        "client_msg_id": "e8cbfb83-1573-43f0-864f-431f2f4d3a2a",
+        "type": "message",
+        "text": "I strongly suggest PostgreSQL. We need ACID compliance for billing.",
+        "user": "U01",
+        "ts": "1783199156.473162",
+        "thread_ts": "1783198436.473162"
+    },
+    {
+        "client_msg_id": "c2e9dfde-3c40-4f61-bb47-3a744638c296",
+        "type": "message",
+        "text": "Agreed. I'll setup the AWS RDS instance today for payment-gateway.",
+        "user": "U02",
+        "ts": "1783199636.473162",
+        "thread_ts": "1783198436.473162"
+    },
+    {
+        "client_msg_id": "da03641a-d55c-4282-8d2d-7201ce3442fd",
+        "type": "message",
+        "text": "Perfect, capturing this architecture decision in ENG-1023.",
+        "user": "U04",
+        "ts": "1783199336.473162",
+        "thread_ts": "1783198436.473162"
+    },
+    {
+        "client_msg_id": "cc19bfa3-ca2a-4c08-a17a-7cdd3edbe8b9",
+        "type": "message",
+        "text": "I just trained the new model for Project Zeus. It's pushed to the MLflow registry.",
+        "user": "U05",
+        "ts": "1783378436.473162",
+        "thread_ts": "1783378436.473162"
+    },
+    {
+        "client_msg_id": "eb3a72c8-a670-4128-acb1-a824a00362de",
+        "type": "message",
+        "text": "Awesome. We can integrate that into user-dashboard now.",
+        "user": "U01",
+        "ts": "1783379336.473162",
+        "thread_ts": "1783378436.473162"
+    },
+    {
+        "client_msg_id": "82155087-fc15-4b86-8e90-c197f7b18c0d",
+        "type": "message",
+        "text": "Make sure frontend-app has the updated dependencies before we deploy.",
+        "user": "U02",
+        "ts": "1783379036.473162",
+        "thread_ts": "1783378436.473162"
+    },
+    {
+        "client_msg_id": "06a456dc-6cd0-4bef-9cf6-4cdc1f1257a4",
+        "type": "message",
+        "text": "Hey <@U01>, users are reporting that the payment-gateway is timing out.",
+        "user": "U03",
+        "ts": "1783569236.473162",
+        "thread_ts": "1783569236.473162"
+    },
+    {
+        "client_msg_id": "aaa3d545-e929-4580-a58d-bfd1a3ed8ad0",
+        "type": "message",
+        "text": "Let me check the logs in Datadog... Ah, the database index is missing. I'll create a hotfix PR in data-pipelines.",
+        "user": "U01",
+        "ts": "1783569716.473162",
+        "thread_ts": "1783569236.473162"
+    },
+    {
+        "client_msg_id": "2f5886d3-5e5b-495c-b3b0-1a9127243212",
+        "type": "message",
+        "text": "Once you merge, let me know and I'll trigger the Jenkins pipeline for Project Apollo.",
+        "user": "U02",
+        "ts": "1783569956.473162",
+        "thread_ts": "1783569236.473162"
+    },
+    {
+        "client_msg_id": "8ee79de0-4807-4aae-b846-1161f5315d8a",
+        "type": "message",
+        "text": "Team, for Project Apollo, are we going with MongoDB or PostgreSQL for the new payment-gateway?",
+        "user": "U04",
+        "ts": "1783738436.473162",
+        "thread_ts": "1783738436.473162"
+    },
+    {
+        "client_msg_id": "19be5166-0d28-4436-91b4-4ea1a699f46b",
+        "type": "message",
+        "text": "I strongly suggest PostgreSQL. We need ACID compliance for billing.",
+        "user": "U01",
+        "ts": "1783739096.473162",
+        "thread_ts": "1783738436.473162"
+    },
+    {
+        "client_msg_id": "9cbdeb68-d091-4fc6-8303-a9fd9cd4132a",
+        "type": "message",
+        "text": "Agreed. I'll setup the AWS RDS instance today for payment-gateway.",
+        "user": "U02",
+        "ts": "1783739036.473162",
+        "thread_ts": "1783738436.473162"
+    },
+    {
+        "client_msg_id": "8abaca57-20de-42dc-9399-7a90fdc7043d",
+        "type": "message",
+        "text": "Perfect, capturing this architecture decision in ENG-1044.",
+        "user": "U04",
+        "ts": "1783739336.473162",
+        "thread_ts": "1783738436.473162"
+    },
+    {
+        "client_msg_id": "e04b94fd-363b-44c0-8581-8d1e62ae154e",
+        "type": "message",
+        "text": "I am deploying the new recommendation-engine version to production now. Related to ticket ENG-1044.",
+        "user": "U02",
+        "ts": "1783914836.473162",
+        "thread_ts": "1783914836.473162"
+    },
+    {
+        "client_msg_id": "00a1d9dd-8265-4065-bb94-b5242d9add5a",
+        "type": "message",
+        "text": "Wait, did PR #405 get merged into data-pipelines for Data Lake Migration?",
+        "user": "U01",
+        "ts": "1783915616.473162",
+        "thread_ts": "1783914836.473162"
+    },
+    {
+        "client_msg_id": "560e7b2f-2dec-4bd5-ab32-89e27f75215a",
+        "type": "message",
+        "text": "Yes, <@U01> approved it this morning.",
+        "user": "U02",
+        "ts": "1783915316.473162",
+        "thread_ts": "1783914836.473162"
+    },
+    {
+        "client_msg_id": "072a1c20-3027-41e0-a77d-1992c70eb285",
+        "type": "message",
+        "text": "Uh oh, I'm seeing 500 errors on the frontend dashboard right after this deploy. Opening INC-402.",
+        "user": "U03",
+        "ts": "1783916636.473162",
+        "thread_ts": "1783914836.473162"
+    },
+    {
+        "client_msg_id": "81e7bc0b-6b53-47e3-b2ce-4d4ba8f91a9d",
+        "type": "message",
+        "text": "Rolling back recommendation-engine. Looks like it depends on the old database schema.",
+        "user": "U02",
+        "ts": "1783918196.473162",
+        "thread_ts": "1783914836.473162"
+    },
+    {
+        "client_msg_id": "65beb5ba-072e-4692-9b9b-4074b97e81cc",
+        "type": "message",
+        "text": "Hey <@U01>, users are reporting that the payment-gateway is timing out.",
+        "user": "U03",
+        "ts": "1784084036.473162",
+        "thread_ts": "1784084036.473162"
+    },
+    {
+        "client_msg_id": "059343cc-1c79-4912-8c6b-fbf4e173edff",
+        "type": "message",
+        "text": "Let me check the logs in Datadog... Ah, the database index is missing. I'll create a hotfix PR in data-pipelines.",
+        "user": "U01",
+        "ts": "1784084216.473162",
+        "thread_ts": "1784084036.473162"
+    },
+    {
+        "client_msg_id": "109eb531-6dba-4b9a-9921-c61bf4c2ae1b",
+        "type": "message",
+        "text": "Once you merge, let me know and I'll trigger the Jenkins pipeline for Project Zeus.",
+        "user": "U02",
+        "ts": "1784085596.473162",
+        "thread_ts": "1784084036.473162"
+    },
+    {
+        "client_msg_id": "a432d815-ac8f-444c-ab2e-f1ee4057e09d",
+        "type": "message",
+        "text": "Team, for Data Lake Migration, are we going with MongoDB or PostgreSQL for the new recommendation-engine?",
+        "user": "U04",
+        "ts": "1784264036.473162",
+        "thread_ts": "1784264036.473162"
+    },
+    {
+        "client_msg_id": "4a1bd857-c7ab-4125-af2e-6efee06f6e06",
+        "type": "message",
+        "text": "I strongly suggest PostgreSQL. We need ACID compliance for billing.",
+        "user": "U01",
+        "ts": "1784264216.473162",
+        "thread_ts": "1784264036.473162"
+    },
+    {
+        "client_msg_id": "0a064389-768d-4f17-949a-397115e884c6",
+        "type": "message",
+        "text": "Agreed. I'll setup the AWS RDS instance today for recommendation-engine.",
+        "user": "U02",
+        "ts": "1784264276.473162",
+        "thread_ts": "1784264036.473162"
+    },
+    {
+        "client_msg_id": "2784bb6c-7cc5-4d6a-b22d-cabc7db82606",
+        "type": "message",
+        "text": "Perfect, capturing this architecture decision in ENG-1044.",
+        "user": "U04",
+        "ts": "1784266196.473162",
+        "thread_ts": "1784264036.473162"
+    }
+]
