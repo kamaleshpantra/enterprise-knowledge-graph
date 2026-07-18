@@ -1,52 +1,92 @@
-# Enterprise Knowledge Graph Construction and GraphRAG
+# Enterprise Knowledge Graph
 
-This project implements a complete, enterprise-grade Knowledge Graph construction and GraphRAG system using 100% free, local tools. 
+## Ontology-Guided Enterprise Knowledge Graph Construction from Slack Conversations using Large Language Models
 
-## Tech Stack
-- **Graph Database**: Neo4j (Local)
-- **Vector Database**: ChromaDB (Local)
-- **LLM**: Llama 3 (8B) via Ollama (Local)
-- **Embeddings**: HuggingFace `all-MiniLM-L6-v2` (Local)
-- **Backend API**: FastAPI
-- **Frontend UI**: Streamlit
+---
 
-## Setup Instructions
+## Overview
 
-1. **Install Dependencies**
-```bash
-pip install -r requirements.txt
-```
+Enterprise organizations generate enormous amounts of knowledge in Slack conversations. Unfortunately, much of this knowledge becomes difficult to retrieve over time.
 
-2. **Generate Synthetic Slack Data**
-Run the data generator to create a rich organizational dataset spanning incidents, deployments, and PRs.
-```bash
-python scripts/generate_synthetic_slack_data.py
-```
+This project constructs an ontology-guided enterprise knowledge graph from Slack conversations and combines Neo4j with GraphRAG to enable intelligent enterprise knowledge retrieval.
 
-3. **Start Infrastructure (Docker/Local)**
-Make sure you have [Ollama](https://ollama.com/) running locally with the Llama 3 model installed (`ollama run llama3`).
-Ensure Neo4j Community Edition is running locally on port 7687.
+---
 
-4. **Initialize Knowledge Graph**
-Setup constraints and ingest nodes (Ensure `.env` contains Neo4j credentials if not default).
-```bash
-python neo4j/graph_builder.py
-```
+## Objectives
 
-5. **Start the API Server**
-```bash
-python backend/main.py
-```
+- Construct an enterprise knowledge graph from Slack
+- Design an enterprise ontology
+- Build a Neo4j graph database
+- Perform ontology-guided LLM extraction
+- Implement Hybrid GraphRAG Retrieval
+- Evaluate against Vector RAG
 
-6. **Start the Frontend Chat Interface**
-```bash
-streamlit run frontend/app.py
-```
+---
 
-## Research Paper
-The academic research paper draft accompanying this architecture is located in `paper/draft.md`.
+## System Architecture
 
-## Features
-- **Thread-aware Extraction**: Reconstructs Slack threads before passing to the LLM to preserve crucial multi-hop context.
-- **Confidence-based Relationships**: Edges in the Knowledge Graph are weighted by the LLM's confidence score.
-- **Zero-Cost Local Architecture**: Ensures complete data privacy and 0 API costs.
+Slack Export
+
+↓
+
+Thread Reconstruction
+
+↓
+
+LLM Information Extraction
+
+↓
+
+Ontology Validation
+
+↓
+
+Neo4j Knowledge Graph
+
+↓
+
+Hybrid Graph Retrieval
+
+↓
+
+LLM Question Answering
+
+---
+
+## Technology Stack
+
+- Python
+- Neo4j
+- OpenAI API
+- LangChain
+- FAISS
+- Docker
+- FastAPI
+- NetworkX
+
+---
+
+## Project Status
+
+🚧 Under Development
+
+Current Phase:
+
+- [ ] Ontology Design
+- [ ] Slack Parser
+- [ ] Neo4j Integration
+- [ ] Graph Construction
+- [ ] Hybrid Retrieval
+- [ ] Evaluation
+
+---
+
+## Research Contribution
+
+This project investigates ontology-guided enterprise knowledge graph construction from Slack conversations using LLMs and evaluates hybrid graph retrieval for enterprise knowledge management.
+
+---
+
+## License
+
+MIT License
