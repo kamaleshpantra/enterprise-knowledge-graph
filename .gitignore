@@ -40,4 +40,6 @@ htmlcov/
 
 chroma_db/
 
+data/chroma_db/
+
 faiss_index/
